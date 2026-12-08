@@ -1,0 +1,64 @@
+# Typist: typist-core (settings, selection, the on-device and Chat API clients, the stores), typist-engine (typing suggestions and the ;;
+# rewrite) and typist, the binary and the only bundle: the menu bar, Settings and the grey-text panel.
+[workspace]
+members = ["crates/typist-core", "crates/typist-engine"]
+default-members = [".", "crates/typist-core", "crates/typist-engine"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+authors = ["yuliang"]
+edition = "2021"
+
+[workspace.dependencies]
+typist-core = { path = "crates/typist-core" }
+typist-engine = { path = "crates/typist-engine" }
+tauri = { version = "2", features = ["tray-icon", "image-png", "macos-private-api"] }
+tauri-plugin-global-shortcut = "2"
+tauri-plugin-single-instance = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+regex = "1"
+base64 = "0.23"
+plist = "1"
+sha2 = "0.11"
+libc = { version = "0.2", features = ["extra_traits"] }
+# Pinned: it subclasses NSWindow through private API, so an upgrade is tested on purpose.
+tauri-nspanel = "=2.1.1"
+objc2 = "0.6"
+objc2-foundation = "0.3"
+
+[package]
+name = "typist"
+description = "Typist: grey-text typing suggestions in any Mac app. Tab takes them, Esc puts them away."
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "typist"
+path = "src/main.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+typist-core.workspace = true
+typist-engine.workspace = true
+tauri.workspace = true
+tauri-plugin-global-shortcut.workspace = true
+tauri-plugin-single-instance.workspace = true
+serde_json.workspace = true
+
+[target.'cfg(target_os = "macos")'.dependencies]
+tauri-nspanel.workspace = true
+
+[dev-dependencies]
+typist-core = { workspace = true, features = ["test-support"] }
+
+[profile.release]
+panic = "abort"
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true

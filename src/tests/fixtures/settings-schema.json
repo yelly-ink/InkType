@@ -1,0 +1,118 @@
+[
+  {
+    "key": "typing.enabled",
+    "section": "typist",
+    "default": true,
+    "shareable": false,
+    "offMac": false,
+    "type": "bool"
+  },
+  {
+    "key": "typing.off",
+    "section": "typist",
+    "default": "",
+    "shareable": true,
+    "offMac": false,
+    "type": "text"
+  },
+  {
+    "key": "typing.pauseMs",
+    "section": "typist",
+    "default": 550,
+    "shareable": true,
+    "offMac": false,
+    "type": "int",
+    "min": 150,
+    "max": 2000
+  },
+  {
+    "key": "typing.with",
+    "section": "typist",
+    "default": "auto",
+    "shareable": false,
+    "offMac": true,
+    "type": "choice",
+    "choices": [
+      "auto",
+      "apple",
+      "ollama",
+      "chatapi"
+    ]
+  },
+  {
+    "key": "typing.ollamaModel",
+    "section": "typist",
+    "default": "qwen2.5:1.5b",
+    "shareable": true,
+    "offMac": false,
+    "type": "text"
+  },
+  {
+    "key": "typing.chatApiUrl",
+    "section": "typist",
+    "default": "",
+    "shareable": false,
+    "offMac": true,
+    "type": "text"
+  },
+  {
+    "key": "typing.chatApiModel",
+    "section": "typist",
+    "default": "",
+    "shareable": false,
+    "offMac": false,
+    "type": "text"
+  },
+  {
+    "key": "typing.backward",
+    "section": "typist",
+    "default": true,
+    "shareable": false,
+    "offMac": false,
+    "type": "bool"
+  },
+  {
+    "key": "typing.forward",
+    "section": "typist",
+    "default": false,
+    "shareable": false,
+    "offMac": false,
+    "type": "bool"
+  },
+  {
+    "key": "typing.trigger",
+    "section": "typist",
+    "default": "spaces",
+    "shareable": true,
+    "offMac": false,
+    "type": "choice",
+    "choices": [
+      "spaces",
+      "marks"
+    ]
+  },
+  {
+    "key": "typing.writeIn",
+    "section": "typist",
+    "default": "same",
+    "shareable": true,
+    "offMac": false,
+    "type": "choice",
+    "choices": [
+      "same",
+      "en",
+      "zh-Hans",
+      "zh-Hant",
+      "ja",
+      "ko",
+      "es",
+      "fr",
+      "de",
+      "it",
+      "pt",
+      "ru",
+      "hi",
+      "vi"
+    ]
+  }
+]

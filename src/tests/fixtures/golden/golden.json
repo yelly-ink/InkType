@@ -1,0 +1,649 @@
+{
+"anchor_from": [
+{
+"anchor": {
+"bottom": 54,
+"endX": 58,
+"top": 20,
+"x": 10
+},
+"end": {
+"height": 14,
+"width": 8,
+"x": 50,
+"y": 40
+},
+"start": {
+"height": 14,
+"width": 30,
+"x": 10,
+"y": 20
+},
+"union": null
+},
+{
+"anchor": {
+"bottom": 34,
+"endX": 40,
+"top": 20,
+"x": 10
+},
+"end": null,
+"start": null,
+"union": {
+"height": 14,
+"width": 30,
+"x": 10,
+"y": 20
+}
+},
+{
+"anchor": null,
+"end": null,
+"start": null,
+"union": {
+"height": 900,
+"width": 840,
+"x": 0,
+"y": 0
+}
+}
+],
+"classify": [
+{
+"bundle": "com.apple.TextEdit",
+"code_score": 1.0,
+"kind": "code",
+"text": "def add(a, b):\n    return a + b\n"
+},
+{
+"bundle": "com.apple.TextEdit",
+"code_score": 0.0,
+"kind": "text",
+"text": "The shipment are late because the carrier missed the pickup window."
+},
+{
+"bundle": "com.apple.TextEdit",
+"code_score": 0.0,
+"kind": "text",
+"text": "for the Seattle warehouse we import from Vietnam"
+},
+{
+"bundle": "com.apple.TextEdit",
+"code_score": 1.0,
+"kind": "code",
+"text": "git status"
+},
+{
+"bundle": "com.apple.TextEdit",
+"code_score": 1.0,
+"kind": "code",
+"text": "$ ls -la /tmp"
+},
+{
+"bundle": "com.apple.TextEdit",
+"code_score": 1.0,
+"kind": "code",
+"text": "cargo build --release"
+},
+{
+"bundle": "com.apple.TextEdit",
+"code_score": 0.0,
+"kind": "text",
+"text": "git is a version control system."
+},
+{
+"bundle": "com.apple.TextEdit",
+"code_score": 1.0,
+"kind": "code",
+"text": "Traceback (most recent call last):\n  File \"a.py\", line 3, in <module>\nValueError: bad"
+},
+{
+"bundle": "com.google.Chrome",
+"code_score": 1.0,
+"kind": "code",
+"text": "  12  const x = 1;\n  13  return x;"
+},
+{
+"bundle": "com.apple.TextEdit",
+"code_score": 0.0,
+"kind": "text",
+"text": "Call `foo()` on the `rows[]` list before the buy; when the team agrees."
+},
+{
+"bundle": "com.apple.TextEdit",
+"code_score": 0.0,
+"kind": "text",
+"text": "We plan the buy; when the team agrees we ship."
+},
+{
+"bundle": "com.microsoft.VSCode",
+"code_score": 0.0,
+"kind": "code",
+"text": "Anything"
+},
+{
+"bundle": "com.jetbrains.intellij",
+"code_score": 0.0,
+"kind": "code",
+"text": "hello"
+},
+{
+"bundle": "com.apple.TextEdit",
+"code_score": 1.0,
+"kind": "code",
+"text": "raise ValueError('x')"
+},
+{
+"bundle": "com.apple.TextEdit",
+"code_score": 0.0,
+"kind": "text",
+"text": "这是一个关于库存的句子。"
+},
+{
+"bundle": "com.apple.TextEdit",
+"code_score": 1.0,
+"kind": "code",
+"text": "SELECT * FROM t WHERE a = 1"
+},
+{
+"bundle": "com.apple.TextEdit",
+"code_score": 1.0,
+"kind": "code",
+"text": "import os"
+},
+{
+"bundle": "com.apple.TextEdit",
+"code_score": 1.0,
+"kind": "code",
+"text": "// a comment"
+},
+{
+"bundle": "com.apple.TextEdit",
+"code_score": 1.0,
+"kind": "code",
+"text": "throw new Error(msg)"
+},
+{
+"bundle": "com.apple.TextEdit",
+"code_score": 0.6666666666666666,
+"kind": "code",
+"text": "if x {\n  y()\n}"
+},
+{
+"bundle": "com.apple.TextEdit",
+"code_score": 0.0,
+"kind": "text",
+"text": "🎉 Launch day! 发布了"
+},
+{
+"bundle": "com.apple.TextEdit",
+"code_score": 0.0,
+"kind": "text",
+"text": ""
+}
+],
+"code_line": [
+{
+"code": true,
+"line": "def add(a, b):"
+},
+{
+"code": true,
+"line": "    return a + b"
+},
+{
+"code": false,
+"line": ""
+},
+{
+"code": false,
+"line": "The shipment are late because the carrier missed the pickup window."
+},
+{
+"code": false,
+"line": "for the Seattle warehouse we import from Vietnam"
+},
+{
+"code": true,
+"line": "git status"
+},
+{
+"code": true,
+"line": "$ ls -la /tmp"
+},
+{
+"code": true,
+"line": "cargo build --release"
+},
+{
+"code": false,
+"line": "git is a version control system."
+},
+{
+"code": true,
+"line": "Traceback (most recent call last):"
+},
+{
+"code": true,
+"line": "  File \"a.py\", line 3, in <module>"
+},
+{
+"code": true,
+"line": "ValueError: bad"
+},
+{
+"code": true,
+"line": "  12  const x = 1;"
+},
+{
+"code": true,
+"line": "  13  return x;"
+},
+{
+"code": false,
+"line": "Call `foo()` on the `rows[]` list before the buy; when the team agrees."
+},
+{
+"code": false,
+"line": "We plan the buy; when the team agrees we ship."
+},
+{
+"code": false,
+"line": "Anything"
+},
+{
+"code": false,
+"line": "hello"
+},
+{
+"code": true,
+"line": "raise ValueError('x')"
+},
+{
+"code": false,
+"line": "这是一个关于库存的句子。"
+},
+{
+"code": true,
+"line": "SELECT * FROM t WHERE a = 1"
+},
+{
+"code": true,
+"line": "import os"
+},
+{
+"code": true,
+"line": "// a comment"
+},
+{
+"code": true,
+"line": "throw new Error(msg)"
+},
+{
+"code": true,
+"line": "if x {"
+},
+{
+"code": false,
+"line": "  y()"
+},
+{
+"code": true,
+"line": "}"
+},
+{
+"code": false,
+"line": "🎉 Launch day! 发布了"
+},
+{
+"code": false,
+"line": ""
+}
+],
+"context_from": [
+{
+"app": "Safari",
+"bundle": "com.apple.Safari",
+"context": {
+"app": "Safari",
+"file": "",
+"private": true,
+"title": "Docs - Private Browsing",
+"url": ""
+},
+"document": "",
+"title": "Docs - Private Browsing",
+"url": "https://example.com/x"
+},
+{
+"app": "Google Chrome",
+"bundle": "com.google.Chrome",
+"context": {
+"app": "Google Chrome",
+"file": "",
+"private": false,
+"title": "Inbox (12) - Gmail",
+"url": "https://mail.google.com/mail/u/0/#inbox?token=abc"
+},
+"document": "",
+"title": "Inbox (12) - Gmail",
+"url": "https://mail.google.com/mail/u/0/#inbox?token=abc"
+},
+{
+"app": "Google Chrome",
+"bundle": "com.google.Chrome",
+"context": {
+"app": "Google Chrome",
+"file": "",
+"private": true,
+"title": "My page - Incognito",
+"url": ""
+},
+"document": "",
+"title": "My page - Incognito",
+"url": "https://a.com"
+},
+{
+"app": "Google Chrome",
+"bundle": "com.google.Chrome",
+"context": {
+"app": "Google Chrome",
+"file": "/Users/me/notes/a b.md",
+"private": false,
+"title": "local",
+"url": "file:///Users/me/notes/a%20b.md"
+},
+"document": "",
+"title": "local",
+"url": "file:///Users/me/notes/a%20b.md"
+},
+{
+"app": "TextEdit",
+"bundle": "com.apple.TextEdit",
+"context": {
+"app": "TextEdit",
+"file": "/Users/me/notes.txt",
+"private": false,
+"title": "notes.txt",
+"url": ""
+},
+"document": "file:///Users/me/notes.txt",
+"title": "notes.txt",
+"url": ""
+},
+{
+"app": "TextEdit",
+"bundle": "com.apple.TextEdit",
+"context": {
+"app": "TextEdit",
+"file": "",
+"private": false,
+"title": "Untitled",
+"url": ""
+},
+"document": "",
+"title": "Untitled",
+"url": "https://ignored.com"
+},
+{
+"app": "Chrome",
+"bundle": "com.google.Chrome",
+"context": {
+"app": "Chrome",
+"file": "",
+"private": false,
+"title": "x",
+"url": ""
+},
+"document": "",
+"title": "x",
+"url": "javascript:alert(1)"
+},
+{
+"app": "Edge",
+"bundle": "com.microsoft.edgemac",
+"context": {
+"app": "Edge",
+"file": "",
+"private": true,
+"title": "新闻 - InPrivate",
+"url": ""
+},
+"document": "",
+"title": "新闻 - InPrivate",
+"url": "https://b.com"
+},
+{
+"app": "",
+"bundle": "",
+"context": {
+"app": "the app",
+"file": "",
+"private": false,
+"title": "t itle",
+"url": ""
+},
+"document": "",
+"title": "t\u0007itle",
+"url": ""
+}
+],
+"fragment_edges": [
+{
+"edges": [
+false,
+false
+],
+"len": 13,
+"loc": 9,
+"value": "Hi team. We ship today"
+},
+{
+"edges": [
+false,
+false
+],
+"len": 13,
+"loc": 0,
+"value": "We ship today"
+},
+{
+"edges": [
+false,
+true
+],
+"len": 1,
+"loc": 2,
+"value": "a\nb c d"
+},
+{
+"edges": [
+false,
+true
+],
+"len": 4,
+"loc": 7,
+"value": "First! then more"
+},
+{
+"edges": [
+false,
+false
+],
+"len": 2,
+"loc": 3,
+"value": "句子。好的"
+}
+],
+"has_secret": [
+{
+"secret": true,
+"text": "AKIAIOSFODNN7EXAMPLE"
+},
+{
+"secret": false,
+"text": "password=hunter2xx"
+},
+{
+"secret": true,
+"text": "-----BEGIN RSA PRIVATE KEY-----"
+},
+{
+"secret": false,
+"text": "ghp_abcdefghijklmnopqrstuvwxyz0123456789"
+},
+{
+"secret": false,
+"text": "just words"
+},
+{
+"secret": false,
+"text": "token: abc"
+},
+{
+"secret": false,
+"text": "aws_secret_access_key = wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+},
+{
+"secret": false,
+"text": "sk-ant-api03-abcdefghijklmnop"
+}
+],
+"snap": [
+{
+"edges": [
+true,
+true
+],
+"len": 11,
+"loc": 5,
+"snap": [
+4,
+16
+],
+"value": "The team will reveiw it"
+},
+{
+"edges": [
+true,
+true
+],
+"len": 4,
+"loc": 4,
+"snap": [
+4,
+4
+],
+"value": "The team will reveiw it"
+},
+{
+"edges": [
+false,
+false
+],
+"len": 11,
+"loc": 0,
+"snap": [
+0,
+11
+],
+"value": "hello world"
+},
+{
+"edges": [
+true,
+true
+],
+"len": 0,
+"loc": 1,
+"snap": [
+1,
+0
+],
+"value": "ab"
+},
+{
+"edges": [
+true,
+true
+],
+"len": 2,
+"loc": 1,
+"snap": [
+1,
+2
+],
+"value": "中文的句子"
+},
+{
+"edges": [
+true,
+true
+],
+"len": 3,
+"loc": 7,
+"snap": [
+7,
+5
+],
+"value": "emoji 😀word here"
+},
+{
+"edges": [
+true,
+true
+],
+"len": 2,
+"loc": 50,
+"snap": [
+0,
+100
+],
+"value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx y"
+},
+{
+"edges": [
+true,
+true
+],
+"len": 3,
+"loc": 2,
+"snap": [
+0,
+5
+],
+"value": "don't stop"
+}
+],
+"value_matches": [
+{
+"len": 2,
+"loc": 3,
+"match": true,
+"selected": "bc",
+"value": "a\r\nbc"
+},
+{
+"len": 3,
+"loc": 3,
+"match": true,
+"selected": "one",
+"value": "1. one two"
+},
+{
+"len": 3,
+"loc": 0,
+"match": false,
+"selected": "two",
+"value": "one two"
+},
+{
+"len": 1,
+"loc": 0,
+"match": false,
+"selected": "x",
+"value": null
+}
+]
+}

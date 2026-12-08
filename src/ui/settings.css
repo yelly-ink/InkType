@@ -1,0 +1,25 @@
+main{padding:18px 22px 28px;max-width:640px}
+h1{font-size:18px;margin:0 0 2px}
+.sub{color:var(--muted);margin:0 0 14px}
+.group{border:1px solid var(--border);border-radius:10px;background:var(--card);margin-bottom:12px}
+.row{display:flex;align-items:flex-start;gap:12px;padding:10px 14px;border-top:1px solid var(--border)}
+.group>.row:first-child{border-top:0}
+.lab{flex:1;min-width:0}
+.lab b{font-weight:600}
+.help{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+.state{display:block;font-size:12px;margin-top:4px}
+.warn{color:var(--danger)}
+.ok{color:var(--ok)}
+.off{opacity:.55}
+select,input[type=text],input[type=password],input[type=number]{font:inherit;padding:4px 7px;border:1px solid var(--border);border-radius:6px;background:var(--card)}
+select{max-width:48%}
+input[type=number]{width:90px}
+button{font:inherit;padding:4px 10px;border:1px solid var(--border);border-radius:6px;background:var(--bg-accent);cursor:pointer}
+button:hover{background:var(--bg-hover)}
+button.link{border:0;background:none;padding:0 2px;color:var(--muted)}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.badge{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:999px;background:var(--bg-accent);border:1px solid var(--border);font-size:12px}
+.foot{color:var(--muted);font-size:12px;margin-top:12px}
+.toggle{width:34px;height:20px;accent-color:var(--accent)}
+@media (prefers-reduced-motion: no-preference){.row{transition:opacity .12s}}
+[hidden]{display:none!important}

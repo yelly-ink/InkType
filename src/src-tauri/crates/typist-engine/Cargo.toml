@@ -1,0 +1,15 @@
+[package]
+name = "typist-engine"
+description = "Typist: grey-text typing suggestions and the ;; rewrite."
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+
+[dependencies]
+typist-core.workspace = true
+serde_json.workspace = true
+
+# The same typist-core the workspace's tests build, so `cargo test -p typist-engine` after a workspace run
+# reuses it instead of building typist-core a second time without the feature.
+[dev-dependencies]
+typist-core = { workspace = true, features = ["test-support"] }

@@ -1,0 +1,9 @@
+# Copy to scripts/signing.local (untracked) and fill in this Mac's values. scripts/dev-app.sh sources it.
+# The signing certificate's SHA-1 (codesign -d -r- on a signed build shows it as "certificate leaf").
+SIGN_IDENTITY=0000000000000000000000000000000000000000
+# The keychain that holds that identity.
+SIGN_KEYCHAIN="$HOME/Library/Keychains/example-signing.keychain-db"
+# The login keychain item (service name) whose password unlocks SIGN_KEYCHAIN.
+SIGN_KEYCHAIN_PASSWORD_ITEM=example-signing-keychain
+# One signed build at a time: every app signed with this certificate must use the same lock path.
+SIGN_LOCK="$HOME/Library/Caches/example.sign-build.lock"

@@ -1,0 +1,13 @@
+/* The Kiro Crew dashboard's theme variables, so the 0.8.0 UI keeps its CSS. Light by default,
+   dark when bridge.mjs sets data-mode=dark (Settings > Appearance, or the system's setting). */
+:root{color-scheme:light;--bg:#fff;--card:#fff;--text:#19161d;--text-strong:#19161d;--muted:#5e5966;--border:#e4e4e7;
+  --bg-accent:#f5f5f5;--bg-hover:#f0f0f0;--accent:#8e48ff;--accent-fg:#fff;--ok:#008543;--danger:#d92544}
+:root[data-mode=dark]{color-scheme:dark;--bg:#19161d;--card:#211d25;--text:#f2f1f4;--text-strong:#f2f1f4;--muted:#938f9b;
+  --border:#352f3d;--bg-accent:#1c1922;--bg-hover:#28242e;--accent:#8e48ff;--accent-fg:#fff;--ok:#3fb950;--danger:#f94359}
+/* Before the script runs, follow the system so a dark Mac never flashes white. */
+@media (prefers-color-scheme: dark){:root:not([data-mode]){color-scheme:dark;--bg:#19161d;--card:#211d25;--text:#f2f1f4;
+  --text-strong:#f2f1f4;--muted:#938f9b;--border:#352f3d;--bg-accent:#1c1922;--bg-hover:#28242e;--ok:#3fb950;--danger:#f94359}}
+html,body{margin:0;background:var(--bg);color:var(--text);
+  font:13px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+select,input,button{color:inherit}
